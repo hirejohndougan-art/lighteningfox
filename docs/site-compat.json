@@ -1,66 +1,66 @@
 {
- "last_run": "2026-12-07",
+ "last_run": "2026-12-15",
  "sites": {
   "https://accounts.google.com/": {
    "category": "Email and accounts",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Works",
    "likeness": 99.3,
    "name": "Google sign-in (Gmail)",
    "previous_grade": "Usable",
    "script_errors": 0,
-   "seconds": 0.8,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 0.9,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://apnews.com/": {
    "category": "News",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Works",
    "likeness": 99.1,
    "name": "AP News",
    "previous_grade": "Broken",
    "script_errors": 0,
-   "seconds": 0.2,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 0.3,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://developer.mozilla.org/en-US/": {
    "category": "Reference",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Broken",
-   "likeness": 32.5,
+   "likeness": 45.6,
    "name": "MDN Web Docs",
    "script_errors": 0,
-   "seconds": 1.1,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 1.3,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://docs.rs/": {
    "category": "Developer",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Works",
-   "likeness": 97.7,
+   "likeness": 97.6,
    "name": "docs.rs",
    "script_errors": 0,
    "seconds": 0.7,
-   "version": "0.1.0 (672ba37)"
+   "version": "0.1.0 (40fc35e)"
   },
   "https://duckduckgo.com/": {
    "category": "Search",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Works",
-   "likeness": 91.0,
+   "likeness": 95.0,
    "name": "DuckDuckGo",
    "script_errors": 0,
    "seconds": 1.3,
-   "version": "0.1.0 (672ba37)"
+   "version": "0.1.0 (40fc35e)"
   },
   "https://en.wikipedia.org/wiki/Web_browser": {
    "category": "Reference",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [
     "[js error] Uncaught (in promise): TypeError: cannot convert 'null' or 'undefined' to object"
    ],
@@ -69,130 +69,136 @@
    "name": "Wikipedia article",
    "previous_grade": "Works",
    "script_errors": 1,
-   "seconds": 2.5,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 2.9,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://example.com/": {
    "category": "Basics",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Works",
    "likeness": 88.5,
    "name": "Example Domain",
    "previous_grade": "Usable",
    "script_errors": 0,
-   "seconds": 2.6,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 2.2,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://github.com/": {
    "category": "Developer",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Works",
    "likeness": 92.6,
    "name": "GitHub",
    "previous_grade": "Broken",
    "script_errors": 0,
-   "seconds": 8.5,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 9.4,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://github.com/hirejohndougan-art/lighteningfox": {
    "category": "Developer",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Works",
    "likeness": 93.6,
    "name": "GitHub repository page",
    "previous_grade": "Usable",
    "script_errors": 0,
-   "seconds": 6.4,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 7.6,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://html.duckduckgo.com/html/?q=ironswift": {
    "category": "Search",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Usable",
-   "likeness": 69.3,
+   "likeness": 69.1,
    "name": "DuckDuckGo results (HTML)",
    "script_errors": 0,
-   "seconds": 3.3,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 2.6,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://lite.cnn.com/": {
    "category": "News",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Works",
-   "likeness": 92.2,
+   "likeness": 91.6,
    "name": "CNN (lite)",
    "script_errors": 0,
-   "seconds": 0.3,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 0.4,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://mastodon.social/explore": {
    "category": "Social and forums",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [
     "[js error] TypeError: cannot convert 'null' or 'undefined' to object",
     "[js error] TypeError: cannot convert 'null' or 'undefined' to object"
    ],
    "grade": "Works",
-   "likeness": 97.7,
+   "likeness": 96.5,
    "name": "Mastodon",
    "previous_grade": "Usable",
    "script_errors": 0,
-   "seconds": 13.5,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 15.1,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://medium.com/": {
    "category": "Sites and blogs",
-   "checked": "2026-12-07",
-   "first_errors": [],
-   "grade": "Works",
-   "likeness": 94.1,
+   "checked": "2026-12-15",
+   "first_errors": [
+    "[js error] inline script #306: ReferenceError: ReadableStream is not defined (unknown at :1:258)",
+    "[js error] inline script #311: TypeError: cannot convert 'null' or 'undefined' to object (unknown at :1:29)",
+    "[js error] inline script #314: TypeError: cannot convert 'null' or 'undefined' to object (unknown at :1:29)",
+    "[js error] Error: No stream found for single fetch decoding",
+    "[js error] TypeError: Cannot destructure 'null' value"
+   ],
+   "grade": "Usable",
+   "likeness": 94.0,
    "name": "Medium",
-   "previous_grade": "Usable",
-   "script_errors": 0,
-   "seconds": 0.2,
-   "version": "0.1.0 (672ba37)"
+   "previous_grade": "Works",
+   "script_errors": 3,
+   "seconds": 5.8,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://news.ycombinator.com/": {
    "category": "Social and forums",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Works",
-   "likeness": 95.5,
+   "likeness": 95.4,
    "name": "Hacker News",
    "script_errors": 0,
-   "seconds": 0.5,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 0.6,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://old.reddit.com/": {
    "category": "Social and forums",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Works",
    "likeness": 98.2,
    "name": "Reddit (old)",
    "script_errors": 0,
-   "seconds": 0.1,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 0.2,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://outlook.live.com/": {
    "category": "Email and accounts",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Works",
-   "likeness": 99.0,
+   "likeness": 99.1,
    "name": "Outlook",
    "script_errors": 0,
-   "seconds": 0.8,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 1.3,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://proton.me/": {
    "category": "Email and accounts",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [
     "[js error] Error: Minified React error #419; visit https://react.dev/errors/419 for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
    ],
@@ -200,58 +206,58 @@
    "likeness": 81.9,
    "name": "Proton",
    "script_errors": 0,
-   "seconds": 20.8,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 24.9,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://stackoverflow.com/questions": {
    "category": "Social and forums",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Works",
    "likeness": 100.0,
    "name": "Stack Overflow",
    "script_errors": 0,
    "seconds": 0.2,
-   "version": "0.1.0 (672ba37)"
+   "version": "0.1.0 (40fc35e)"
   },
   "https://text.npr.org/": {
    "category": "News",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Works",
    "likeness": 95.0,
    "name": "NPR (text)",
    "script_errors": 0,
-   "seconds": 1.0,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 1.6,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://wordpress.org/": {
    "category": "Sites and blogs",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Works",
-   "likeness": 92.2,
+   "likeness": 92.4,
    "name": "WordPress.org",
    "previous_grade": "Usable",
    "script_errors": 0,
    "seconds": 2.9,
-   "version": "0.1.0 (672ba37)"
+   "version": "0.1.0 (40fc35e)"
   },
   "https://www.amazon.com/": {
    "category": "Shopping",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
-   "grade": "Works",
-   "likeness": 99.9,
+   "grade": "Broken",
+   "likeness": 44.5,
    "name": "Amazon",
-   "previous_grade": "Usable",
+   "previous_grade": "Works",
    "script_errors": 0,
-   "seconds": 0.5,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 0.8,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://www.archive.org/": {
    "category": "Reference",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [
     "[js error] Uncaught (in promise): TypeError: cannot set non-writable property: options",
     "[js error] Uncaught (in promise): TypeError: cannot set non-writable property: options",
@@ -265,23 +271,23 @@
    "previous_grade": "Usable",
    "script_errors": 15,
    "seconds": 6.2,
-   "version": "0.1.0 (672ba37)"
+   "version": "0.1.0 (40fc35e)"
   },
   "https://www.bbc.com/news": {
    "category": "News",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Broken",
-   "likeness": 37.5,
+   "likeness": 41.9,
    "name": "BBC News",
    "previous_grade": "Usable",
    "script_errors": 0,
-   "seconds": 10.9,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 14.6,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://www.bing.com/": {
    "category": "Search",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [
     "[js error] https://www.bing.com/rp/y0FIYYexdcTnfTPn_eeXWjGKdT8.br.js: ReferenceError: sj_be is not defined (unknown at :1:885)",
     "[js error] https://www.bing.com/rp/s8ZU1MEe7U8FbDrqIJSB7aDTHHU.br.js: ReferenceError: _w is not defined (unknown at :1:6051)"
@@ -291,68 +297,68 @@
    "name": "Bing",
    "script_errors": 2,
    "seconds": 1.4,
-   "version": "0.1.0 (672ba37)"
+   "version": "0.1.0 (40fc35e)"
   },
   "https://www.craigslist.org/": {
    "category": "Shopping",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Works",
-   "likeness": 92.2,
+   "likeness": 92.0,
    "name": "Craigslist",
    "script_errors": 0,
-   "seconds": 1.9,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 2.7,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://www.dickinsonhistoricalsociety.org/": {
    "category": "Sites and blogs",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
-   "grade": "Works",
-   "likeness": 100.0,
+   "grade": "Broken",
+   "likeness": 21.5,
    "name": "Dickinson Historical Society (WordPress)",
-   "previous_grade": "Broken",
+   "previous_grade": "Works",
    "script_errors": 0,
-   "seconds": 0.3,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 28.9,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://www.ebay.com/": {
    "category": "Shopping",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Works",
    "likeness": 99.7,
    "name": "eBay",
    "previous_grade": "Usable",
    "script_errors": 0,
-   "seconds": 0.2,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 0.3,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://www.etsy.com/": {
    "category": "Shopping",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Works",
-   "likeness": 98.3,
+   "likeness": 99.7,
    "name": "Etsy",
    "script_errors": 0,
-   "seconds": 0.2,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 0.4,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://www.google.com/": {
    "category": "Search",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Works",
-   "likeness": 93.4,
+   "likeness": 98.5,
    "name": "Google",
    "script_errors": 0,
-   "seconds": 1.6,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 1.7,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://www.imdb.com/": {
    "category": "Video and media",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [
     "[js error] Uncaught (in promise): NotSupportedError: crypto.subtle.importKey isn't supported yet"
    ],
@@ -360,74 +366,76 @@
    "likeness": 99.8,
    "name": "IMDb",
    "script_errors": 1,
-   "seconds": 5.6,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 6.1,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://www.irs.gov/": {
    "category": "Government",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [
-    "[js error] https://www.irs.gov/pub/js/js_NELSiN_9nLTaQ3wSHTpA1N0HPVrnP-L_wf4ZThhYf6s.js?scope=footer&delta=2&language=en&theme=pup_irs_barrio&include=eJx1j2tywyAMhC9kzJEYGWRQDYgI0SS3r-M0M82jP0Ds7icQ4D"
+    "[js error] https://www.irs.gov/pub/js/js_9k3Zwc7JslRZ0m7QRmw2sQ7e9AMCavTwr3Zj35LbSI4.js?scope=footer&delta=2&language=en&theme=pup_irs_barrio&include=eJx1kGtywyAMhC9kzJEYGWRQDYgI0SS3r-M0M82jP0Ds7scgAd"
    ],
    "grade": "Usable",
    "likeness": 86.1,
    "name": "IRS",
    "script_errors": 1,
-   "seconds": 10.8,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 12.9,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://www.nytimes.com/": {
    "category": "News",
-   "checked": "2026-12-07",
-   "first_errors": [],
-   "grade": "Works",
-   "likeness": 98.6,
+   "checked": "2026-12-15",
+   "first_errors": [
+    "[js error] https://rumcdn.geoedge.be/b3960cc6-bfd2-4adc-910c-6e917e8a6a0e/grumi-ip.js: TypeError: cannot convert 'null' or 'undefined' to object (unknown at :1:19214)"
+   ],
+   "grade": "Usable",
+   "likeness": 88.8,
    "name": "New York Times",
-   "previous_grade": "Usable",
-   "script_errors": 0,
-   "seconds": 0.3,
-   "version": "0.1.0 (672ba37)"
+   "previous_grade": "Works",
+   "script_errors": 1,
+   "seconds": 42.0,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://www.reddit.com/": {
    "category": "Social and forums",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Works",
    "likeness": 98.6,
    "name": "Reddit",
    "script_errors": 0,
-   "seconds": 0.1,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 0.2,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://www.rust-lang.org/": {
    "category": "Developer",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Usable",
    "likeness": 77.4,
    "name": "Rust",
    "previous_grade": "Broken",
    "script_errors": 0,
-   "seconds": 0.6,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 0.7,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://www.texas.gov/": {
    "category": "Government",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [
     "[js error] ReferenceError: access of uninitialized binding"
    ],
    "grade": "Broken",
-   "likeness": 15.2,
+   "likeness": 55.3,
    "name": "Texas.gov",
    "previous_grade": "Works",
    "script_errors": 0,
-   "seconds": 2.7,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 3.8,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://www.theguardian.com/": {
    "category": "News",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [
     "[js error] Uncaught (in promise): TypeError: Failed to fetch",
     "[js error] Uncaught (in promise): TypeError: Failed to fetch",
@@ -435,64 +443,66 @@
     "[js error] Uncaught (in promise): TypeError: Failed to fetch",
     "[js error] Uncaught (in promise): TypeError: Failed to fetch"
    ],
-   "grade": "Broken",
-   "likeness": 32.6,
+   "grade": "Usable",
+   "likeness": 84.3,
    "name": "The Guardian",
-   "script_errors": 13,
-   "seconds": 12.5,
-   "version": "0.1.0 (672ba37)"
+   "previous_grade": "Broken",
+   "script_errors": 12,
+   "seconds": 16.8,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://www.usa.gov/": {
    "category": "Government",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Usable",
-   "likeness": 79.4,
+   "likeness": 79.9,
    "name": "USA.gov",
    "script_errors": 0,
-   "seconds": 1.0,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 1.7,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://www.weather.gov/": {
    "category": "Reference",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [
     "[js error] https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=DOC&sub-agency=NOAA&yt=true&pga4=G-736JJ6NL0V: TypeError: not a callable function (unknown at :67:237)",
     "[js error] https://www.weather.gov/source/nws/govshutdown.js: SyntaxError: unexpected token '<', primary expression at line 1, col 1 (native)"
    ],
    "grade": "Usable",
-   "likeness": 95.7,
+   "likeness": 94.2,
    "name": "National Weather Service",
    "script_errors": 2,
-   "seconds": 1.0,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 1.2,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://www.wikipedia.org/": {
    "category": "Reference",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [],
    "grade": "Works",
-   "likeness": 91.4,
+   "likeness": 91.1,
    "name": "Wikipedia portal",
    "previous_grade": "Usable",
    "script_errors": 0,
-   "seconds": 0.6,
-   "version": "0.1.0 (672ba37)"
+   "seconds": 0.8,
+   "version": "0.1.0 (40fc35e)"
   },
   "https://www.youtube.com/": {
    "category": "Video and media",
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "first_errors": [
-    "[js error] https://www.youtube.com/s/desktop/f20cf4c8/jsbin/webcomponents-all-noPatch.vflset/webcomponents-all-noPatch.js: TypeError: cannot convert 'null' or 'undefined' to object (unknown at :291:44",
-    "[js error] https://www.youtube.com/s/desktop/f20cf4c8/jsbin/spf.vflset/spf.js: TypeError: not a callable function (unknown at :88:287)",
-    "[js error] https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.kevlar_base.en_US.FDeVSgvEpqs.es5.O/am=AAAAAAACAACAAEgJ/d=1/br=1/rs=AGKMywG6XNdJnbUhCCORqOQnQQaRaeVZsw/m=kevlar_base_module,kevl"
+    "[js error] https://www.youtube.com/s/desktop/b7a00249/jsbin/webcomponents-all-noPatch.vflset/webcomponents-all-noPatch.js: TypeError: cannot convert 'null' or 'undefined' to object (unknown at :291:44",
+    "[js error] https://www.youtube.com/s/desktop/b7a00249/jsbin/spf.vflset/spf.js: TypeError: not a callable function (unknown at :88:287)",
+    "[js error] https://www.youtube.com/s/desktop/b7a00249/jsbin/webcomponents-all-noPatch.vflset/webcomponents-all-noPatch.js: TypeError: cannot convert 'null' or 'undefined' to object (unknown at :291:44",
+    "[js error] https://www.youtube.com/s/_/ytmainappweb/_/js/k=ytmainappweb.base_module_set.en_US.i7454Bca3F4.es5.O/am=AAAAAEAAAAAAAiA1/d=1/exm=base/ed=1/br=1/rs=AGKMywEAgs9NYXv78k5plLZw61DjPFYmVw/m=late,"
    ],
    "grade": "Usable",
-   "likeness": 80.1,
+   "likeness": 79.6,
    "name": "YouTube (page only; no video yet)",
-   "script_errors": 3,
-   "seconds": 6.0,
-   "version": "0.1.0 (672ba37)"
+   "script_errors": 4,
+   "seconds": 7.0,
+   "version": "0.1.0 (40fc35e)"
   }
  }
 }
